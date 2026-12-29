@@ -1,0 +1,6 @@
+{
+  "name": "Alder & Clay",
+  "description": "Small-batch homeware store offering wheel-thrown stoneware, beeswax candles, washed Belgian linen, and archival paper goods.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
